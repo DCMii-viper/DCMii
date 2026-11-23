@@ -60,6 +60,10 @@ A full overview is on [dcmii.de/features](https://dcmii.de/features).
 | **[Google Drive](https://drive.google.com/drive/folders/1TOPeYokL09qGGidg5-iWRLYPqAdklzlh?usp=sharing)** | Direct download of the ZIP packages and the DCMii Sufa Installer. |
 | **[Releases](https://github.com/DCMii-viper/DCMii/releases)** | Release history. |
 
+**Verify the Downloader:** only download DCMii from the links above. To check that your copy is genuine and unmodified, run `Get-FileHash .\DCMii_F16I_Sufa_Downloader.exe -Algorithm SHA256` in PowerShell and compare:
+
+`SHA-256: 3eb9ac5e751b2002855033b87ea841cd84afc2fb3a8fbbcc4466d21796b0455d`
+
 **Packages**
 
 | Package | Required | Contents |
