@@ -32,7 +32,7 @@ Without prior written permission from all relevant rights holders, users are NOT
 This includes, but is not limited to:
 
 - **IDF Mods Project** – Original mod base.
-- **Kaiqi** – CPD contributions.
+- **Kaiqi / Pobit** – CPD and F16V Core contributions (GBU-39/53, WarHUD, AN/AAQ-13).
 - **Roughmaster** – Livery contributions.
 - **Crash** – Livery contributions.
 - **All other original creators and contributors** – Their respective code, textures, models, scripts, liveries, assets, and other contributions.
