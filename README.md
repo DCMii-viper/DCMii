@@ -2,7 +2,10 @@
 
 **Current version: V4.3.0** · Unofficial community project for DCS World · Made by the DCMii Modding Team (Digital Combat Mod Integration Intelligence)
 
-**Website: [dcmii.de](https://dcmii.de)** — features, aircraft, installation guide, changelog and FAQ.
+> ### Download, installation guide and support: **[dcmii.de](https://dcmii.de)**
+> The **DCMii Installer** is available on the **[DCMii Discord](https://discord.gg/d6KDEzaxX)** and in the **[Google Drive folder](https://drive.google.com/drive/folders/1TOPeYokL09qGGidg5-iWRLYPqAdklzlh?usp=sharing)** (too large for GitHub). This repository contains the PDF documentation, README and LICENSE.
+>
+> **[Website](https://dcmii.de)** · **[Download & install](https://dcmii.de/download)** · **[Discord](https://discord.gg/d6KDEzaxX)** · **[Changelog](https://dcmii.de/changelog)** · **[FAQ](https://dcmii.de/faq)**
 
 The DCMii F-16 Sufa Mod brings ten F-16 variants to DCS World, including the F-16I Sufa, the F-16D Barak and the USAF F-16D Block 40/42/50/52, with a two-seat pilot/WSO multicrew system, visible crew figures, native DTC support, the native AN/AAQ-33 Sniper ATP and the GBU-39/53 Small Diameter Bombs. It is based on the **IDF Mods Project** F-16 mod, which the DCMii team has overhauled, substantially extended and fixed.
 
@@ -60,14 +63,13 @@ A full overview is on [dcmii.de/features](https://dcmii.de/features).
 | Option | What it is |
 | --- | --- |
 | **DCMii Installer** (`DCMii_Installer.exe`) | **Recommended.** Downloads and installs DCMii in one step and keeps it up to date. Get it on the [DCMii Discord](https://discord.gg/d6KDEzaxX) or in the [Google Drive folder](https://drive.google.com/drive/folders/1TOPeYokL09qGGidg5-iWRLYPqAdklzlh?usp=sharing). |
-| **[DCMii Downloader](DCMii_F16I_Sufa_Downloader.exe)** | For the manual installation. Fetches the current Main and Liveries ZIPs. |
-| **[Google Drive](https://drive.google.com/drive/folders/1TOPeYokL09qGGidg5-iWRLYPqAdklzlh?usp=sharing)** | Installer, Downloader, the ZIP packages, documentation, README and LICENSE. |
+| **[Google Drive](https://drive.google.com/drive/folders/1TOPeYokL09qGGidg5-iWRLYPqAdklzlh?usp=sharing)** | The installer, the ZIP packages for a manual installation, documentation, README and LICENSE. |
+| **[dcmii.de/download](https://dcmii.de/download)** | Step-by-step guide for both ways. |
 | **[Releases](https://github.com/DCMii-viper/DCMii/releases)** | Release history. |
 
-**Verify your download:** only download DCMii from the links above. To check that your copy is genuine and unmodified, run `Get-FileHash .\<file>.exe -Algorithm SHA256` in PowerShell and compare:
+**Verify your download:** only download DCMii from the links above. To check that your copy is genuine and unmodified, run `Get-FileHash .\DCMii_Installer.exe -Algorithm SHA256` in PowerShell and compare:
 
 - `DCMii_Installer.exe` — `SHA-256: af858908c1cf62bc60602c7219286619389dc65f4cd5e7b5797da81b1d59019c`
-- `DCMii_F16I_Sufa_Downloader.exe` — `SHA-256: 3eb9ac5e751b2002855033b87ea841cd84afc2fb3a8fbbcc4466d21796b0455d`
 
 **Packages**
 
@@ -92,7 +94,7 @@ Later releases: the **Update** button brings every installed package to the new 
 
 ### Option 2 — Manual installation with OvGME
 
-1. Get the two ZIPs with the DCMii Downloader or from Google Drive. Extract the Main ZIP, then extract `DCS_ROOT.zip` and `SAVED_GAMES.zip` inside it. Do not drop the outer Main ZIP into DCS.
+1. Download the two ZIPs from the [Google Drive folder](https://drive.google.com/drive/folders/1TOPeYokL09qGGidg5-iWRLYPqAdklzlh?usp=sharing). Extract the Main ZIP, then extract `DCS_ROOT.zip` and `SAVED_GAMES.zip` inside it. Do not drop the outer Main ZIP into DCS.
 2. Put the seven package folders from `DCS_ROOT.zip` side by side into your OvGME repository (DCS-root profile). Do not merge them together.
    ```
    DCS-Mods/   (example OvGME repository)
@@ -160,7 +162,7 @@ For support, open a ticket on Discord and include your DCS version, aircraft var
 - **Kaiqi / Pobit** — F16V Core: Center Pedestal Display (CPD), GBU-39/53, WarHUD and AN/AAQ-13
 - **Roughmaster** — Hellenic Air Force liveries
 - **Crash** — Bulgarian Air Force liveries
-- **DCMii Modding Team** (viper.spike) — overhaul, multicrew system, features, fixes, Installer, Downloader and packaging
+- **DCMii Modding Team** (viper.spike) — overhaul, multicrew system, features, fixes, Installer and packaging
 - **itsTomK1** — contributions
 - **Sylvi** — extensive multicrew testing
 - **Pixel Storm team** — support for multiplayer development
