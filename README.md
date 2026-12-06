@@ -3,9 +3,9 @@
 **Current version: V4.3.0** · Unofficial community project for DCS World · Made by the DCMii Modding Team (Digital Combat Mod Integration Intelligence)
 
 > ### Download, installation guide and support: **[dcmii.de](https://dcmii.de)**
-> The **DCMii Installer** is available on the **[DCMii Discord](https://discord.gg/d6KDEzaxX)** and in the **[Google Drive folder](https://drive.google.com/drive/folders/1TOPeYokL09qGGidg5-iWRLYPqAdklzlh?usp=sharing)** (too large for GitHub). This repository contains the PDF documentation, README and LICENSE.
+> The **DCMii Installer** is available on the **[DCMii Discord](https://discord.gg/3cS3ACjEs)** and in the **[Google Drive folder](https://drive.google.com/drive/folders/1TOPeYokL09qGGidg5-iWRLYPqAdklzlh?usp=sharing)** (too large for GitHub). This repository contains the PDF documentation, README and LICENSE.
 >
-> **[Website](https://dcmii.de)** · **[Download & install](https://dcmii.de/download)** · **[Discord](https://discord.gg/d6KDEzaxX)** · **[Changelog](https://dcmii.de/changelog)** · **[FAQ](https://dcmii.de/faq)**
+> **[Website](https://dcmii.de)** · **[Download & install](https://dcmii.de/download)** · **[Discord](https://discord.gg/3cS3ACjEs)** · **[Changelog](https://dcmii.de/changelog)** · **[FAQ](https://dcmii.de/faq)**
 
 The DCMii F-16 Sufa Mod brings ten F-16 variants to DCS World, including the F-16I Sufa, the F-16D Barak and the USAF F-16D Block 40/42/50/52, with a two-seat pilot/WSO multicrew system, visible crew figures, native DTC support, the native AN/AAQ-33 Sniper ATP and the GBU-39/53 Small Diameter Bombs. It is based on the **IDF Mods Project** F-16 mod, which the DCMii team has overhauled, substantially extended and fixed.
 
@@ -62,7 +62,7 @@ A full overview is on [dcmii.de/features](https://dcmii.de/features).
 
 | Option | What it is |
 | --- | --- |
-| **DCMii Installer** (`DCMii_Installer.exe`) | **Recommended.** Downloads and installs DCMii in one step and keeps it up to date. Get it on the [DCMii Discord](https://discord.gg/d6KDEzaxX) or in the [Google Drive folder](https://drive.google.com/drive/folders/1TOPeYokL09qGGidg5-iWRLYPqAdklzlh?usp=sharing). |
+| **DCMii Installer** (`DCMii_Installer.exe`) | **Recommended.** Downloads and installs DCMii in one step and keeps it up to date. Get it on the [DCMii Discord](https://discord.gg/3cS3ACjEs) or in the [Google Drive folder](https://drive.google.com/drive/folders/1TOPeYokL09qGGidg5-iWRLYPqAdklzlh?usp=sharing). |
 | **[Google Drive](https://drive.google.com/drive/folders/1TOPeYokL09qGGidg5-iWRLYPqAdklzlh?usp=sharing)** | The installer, the ZIP packages for a manual installation, documentation, README and LICENSE. |
 | **[dcmii.de/download](https://dcmii.de/download)** | Step-by-step guide for both ways. |
 | **[Releases](https://github.com/DCMii-viper/DCMii/releases)** | Release history. |
@@ -151,7 +151,7 @@ The night-vision, FLIR and Modern AMRAAM changes apply to all aircraft in DCS wh
 ## Community and support
 
 - **Website:** [dcmii.de](https://dcmii.de)
-- **Discord:** [discord.gg/d6KDEzaxX](https://discord.gg/d6KDEzaxX) — downloads, support tickets, release announcements
+- **Discord:** [discord.gg/3cS3ACjEs](https://discord.gg/3cS3ACjEs) — downloads, support tickets, release announcements
 - **YouTube:** [@viper-spike](https://www.youtube.com/@viper-spike)
 
 For support, open a ticket on Discord and include your DCS version, aircraft variant, a description of the problem and your `dcs.log` if possible. The DCMii Installer writes its own log (**Open log** in the installer).
