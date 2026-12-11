@@ -32,7 +32,8 @@ Without prior written permission from all relevant rights holders, users are NOT
 This includes, but is not limited to:
 
 - **IDF Mods Project** – Original mod base.
-- **Kaiqi / Pobit** – F16V Core contributions (CPD, GBU-39/53, WarHUD, AN/AAQ-13, AN/ALQ-213, AN/ALR-93, AGM-88E, GBU-62).
+- **Kaiqi / Pobit** – F16V-PoBit Core V3.1 contributions (CPD, GBU-39/53, GBU-54, GBU-62, AGM-88E/J, AGM-158, WarHUD, AN/AAQ-13, AN/ALQ-213, AN/ALR-93).
+- **ÇAKIR** – Helios double-image fix (DED and RWR exports).
 - **Roughmaster** – Livery contributions.
 - **Crash** – Livery contributions.
 - **All other original creators and contributors** – Their respective code, textures, models, scripts, liveries, assets, and other contributions.
