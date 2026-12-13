@@ -31,9 +31,9 @@ Full details: [V5.2.0 Changelog](V5.2.0_Changelog.pdf) · [dcmii.de/changelog](h
 - **Deeper multicrew sync** — live fuel (incl. air-to-air refueling, all 48 tank combinations), DED pages and inputs, Data Cartridge waypoints and SMS / inventory counts are synchronized between both seats; smoother canopy, throttle and rotary-switch sync; rear-seat RWR power restored.
 - **Exterior & cockpit** — new 4K F110-GE-129 engine texture, livery custom args to hide the drag-chute ECM pods, flush TGP pylon on the GE two-seaters, restored JHMCS visor housing, Helios double-image fix (by ÇAKIR), AN/ALR-93 threat audio.
 
-V5.1.0 details: [V5.1.0 Changelog](V5.1.0_Changelog.pdf)
+V5.1.0 details: [dcmii.de/changelog/v5-1-0](https://dcmii.de/changelog/v5-1-0)
 
-Earlier releases: [V5.0.0 Changelog](V5.0.0_Changelog.pdf) · [all releases on dcmii.de](https://dcmii.de/changelog)
+Earlier releases: [all releases on dcmii.de](https://dcmii.de/changelog)
 
 ## Aircraft
 
@@ -107,7 +107,7 @@ Step-by-step guide: [dcmii.de/download](https://dcmii.de/download#install)
 - [Installation Instructions](V5.2.0_Installation_Instructions.pdf) — DCMii Installer, updating, aircraft options and troubleshooting
 - [Beginner's Guide](V5.2.0_Beginners_Guide.pdf)
 - [Feature Reference](V5.2.0_Feature_Reference.pdf)
-- [Changelog V5.2.0](V5.2.0_Changelog.pdf) · [V5.1.0](V5.1.0_Changelog.pdf) · [V5.0.0](V5.0.0_Changelog.pdf)
+- [Changelog V5.2.0](V5.2.0_Changelog.pdf) · [earlier releases on dcmii.de](https://dcmii.de/changelog)
 
 ## Multiplayer
 
