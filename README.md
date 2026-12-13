@@ -74,25 +74,20 @@ A full overview is on [dcmii.de/features](https://dcmii.de/features).
 
 | Option | What it is |
 | --- | --- |
-| **DCMii Installer** (`DCMii_Installer.exe`) | **Recommended.** Downloads and installs DCMii in one step and keeps it up to date. Get it on the [DCMii Discord](https://discord.gg/3cS3ACjEs) or in the [Google Drive folder](https://drive.google.com/drive/folders/1TOPeYokL09qGGidg5-iWRLYPqAdklzlh?usp=sharing). |
-| **[Google Drive](https://drive.google.com/drive/folders/1TOPeYokL09qGGidg5-iWRLYPqAdklzlh?usp=sharing)** | The installer, the Zstandard archives for manual installation, documentation, README and LICENSE. |
-| **[dcmii.de/download](https://dcmii.de/download)** | Step-by-step guide for both ways. |
+| **DCMii Installer** (`DCMii_Installer.exe`) | **The only way to install DCMii.** Downloads and installs DCMii in one step and keeps it up to date. Get it on the [DCMii Discord](https://discord.gg/3cS3ACjEs) or in the [Google Drive folder](https://drive.google.com/drive/folders/1TOPeYokL09qGGidg5-iWRLYPqAdklzlh?usp=sharing). |
+| **[Google Drive](https://drive.google.com/drive/folders/1TOPeYokL09qGGidg5-iWRLYPqAdklzlh?usp=sharing)** | The installer, documentation, README and LICENSE. |
+| **[dcmii.de/download](https://dcmii.de/download)** | Step-by-step installation guide. |
 | **[Releases](https://github.com/DCMii-viper/DCMii/releases)** | Release history. |
 
 **Verify your download:** only download DCMii from the links above. To check that your copy is genuine and unmodified, run `Get-FileHash .\DCMii_Installer.exe -Algorithm SHA256` in PowerShell and compare it against the hash published on the [DCMii Discord](https://discord.gg/3cS3ACjEs).
-
-**Archives (manual installation)**
-
-| Archive | Required | Contents |
-| --- | --- | --- |
-| `V5.0.0 DCMii-Project-Core` (Zstandard) | Yes | `DCS_ROOT` folder (four OvGME packages) and `SAVED_GAMES` folder (multicrew scripts: `DCMII_MC_V3` and `Hooks`) |
-| `V5.0.0 DCMii-Project-Liveries` (Zstandard) | No | `F-16C_50`, `F-16D_50`, `F-16D_50_NS`, `F-16D_52` and `F-16D_52_NS` livery folders |
 
 ## Installation
 
 Close DCS before installing or updating. Coming from V4.3.x or earlier: disable and remove all previous DCMii packages in OvGME first (including the retired separate weapon packages).
 
-### Option 1 — DCMii Installer (recommended)
+DCMii is installed and updated **only with the DCMii Installer** — there are no archives for a manual installation. If you manage your mods in OvGME, choose **OvGME install** in the Installer.
+
+### Installation with the DCMii Installer
 
 1. Run the **new** `DCMii_Installer.exe` with DCS closed. It needs no installation of its own.
 2. Choose **Normal install** (the installer manages DCMii itself, no OvGME needed) or **OvGME install** (the DCS packages go into your OvGME mods folder and you enable them in OvGME).
@@ -103,36 +98,13 @@ Close DCS before installing or updating. Coming from V4.3.x or earlier: disable 
 
 Already on V5.0.x or V5.1.0? Download the **new** `DCMii_Installer.exe` (the previous Installer stays on V5.1.0 and shows "No update available"), click **Update** — it downloads only the V5.2.0 update (about 1 GB) — and then check the Aircraft options. Unchanged packages are not rewritten. **Disable** and **Uninstall** restore your original files.
 
-### Option 2 — Manual installation with OvGME (V5.0.0 base)
-
-> **Note:** Google Drive provides the full **V5.0.0** archives. The V5.1.0 / V5.2.0 updates are too complex to apply by hand and are delivered **only through the DCMii Installer**. A purely manual installation therefore runs V5.0.0 — and in multicrew both crew members need the same version. OvGME users who want V5.2.0 can use the installer's **OvGME install** mode.
-
-1. Download the V5.0.0 Zstandard archive(s) from the [Google Drive folder](https://drive.google.com/drive/folders/1TOPeYokL09qGGidg5-iWRLYPqAdklzlh?usp=sharing) and extract them (Windows 11 extracts Zstandard archives natively, or use 7-Zip ZS / PeaZip / WinRAR). Inside `V5.0.0 DCMii-Project-Core`, `DCS_ROOT` and `SAVED_GAMES` are regular folders — no nested archives to unpack.
-2. Put the four package folders from `DCS_ROOT/` side by side into your OvGME repository (DCS-root profile). Do not merge them together.
-   ```
-   DCS-Mods/   (example OvGME repository)
-   ├── DCMii-F-16-Project            required
-   ├── DCMii-PW-229 Sounds-Project   required
-   ├── DCMii-WARHUD-Project          optional
-   └── DCMii-ALR93-Project           optional
-   ```
-3. With DCS closed, enable `DCMii-F-16-Project` and `DCMii-PW-229 Sounds-Project` in OvGME, plus `DCMii-WARHUD-Project` and/or `DCMii-ALR93-Project` if desired.
-4. Copy the `Scripts` folder from `SAVED_GAMES/` into the Saved Games profile your DCS actually uses (for example `Saved Games/DCS` or `DCS.openbeta`), merging with existing `Scripts` and `Hooks` folders and replacing old DCMii files when asked. Afterwards this must exist — watch out for a `Scripts/Scripts` nesting:
-   ```
-   Saved Games/DCS/Scripts/
-   ├── DCMII_MC_V3/        multicrew transport
-   └── Hooks/
-       └── DCMII_MC_Role.lua
-   ```
-5. Optional: extract `V5.0.0 DCMii-Project-Liveries` into `Saved Games/DCS/Liveries`. The aircraft folders sit directly inside the archive.
-
 > **Pobit F16V mod:** DCMii contains the F16V files it needs (F16V-PoBit V3.1 core). Do not install Pobit's F16V mod on top — its installer writes into the DCS folder and overwrites DCMii files.
 
 Step-by-step guide: [dcmii.de/download](https://dcmii.de/download#install)
 
 **Documentation (V5.2.0):**
 
-- [Installation Instructions](V5.2.0_Installation_Instructions.pdf) — Part 1: DCMii Installer & aircraft options · Part 2: manual OvGME installation
+- [Installation Instructions](V5.2.0_Installation_Instructions.pdf) — DCMii Installer, updating, aircraft options and troubleshooting
 - [Beginner's Guide](V5.2.0_Beginners_Guide.pdf)
 - [Feature Reference](V5.2.0_Feature_Reference.pdf)
 - [Changelog V5.2.0](V5.2.0_Changelog.pdf) · [V5.1.0](V5.1.0_Changelog.pdf) · [V5.0.0](V5.0.0_Changelog.pdf)
