@@ -1,164 +1,145 @@
 # DCMii F-16 Sufa Mod for DCS World
 
-**Current version: V5.2.0** · Unofficial community project for DCS World · Made by the DCMii Modding Team (Digital Combat Mod Integration Intelligence)
+**Current version: V6.0.0 “Revolution”** · Unofficial community project for DCS World · Made by the DCMii Modding Team (Digital Combat Mod Integration Intelligence)
 
-> ### Download, installation guide and support: **[dcmii.de](https://dcmii.de)**
-> The **DCMii Installer** is available on the **[DCMii Discord](https://discord.gg/3cS3ACjEs)** and in the **[Google Drive folder](https://drive.google.com/drive/folders/1TOPeYokL09qGGidg5-iWRLYPqAdklzlh?usp=sharing)** (too large for GitHub). This repository contains the PDF documentation, README and LICENSE.
+> ### Download, guides and support: **[dcmii.de](https://dcmii.de)**
+> DCMii is installed with the **DCMii Installer 2.0**. Get it from **[dcmii.de/download](https://dcmii.de/download)**, our **[Discord](https://discord.com/invite/ywu89ZJweG)** or right here: **[DCMii_Installer_2.0.msi](DCMii_Installer_2.0.msi)**. This repository contains the installer, the guides, README and LICENSE. The mod itself is too large for GitHub, the installer downloads it for you.
 >
-> **[Website](https://dcmii.de)** · **[Download & install](https://dcmii.de/download)** · **[Discord](https://discord.gg/3cS3ACjEs)** · **[Changelog](https://dcmii.de/changelog)** · **[FAQ](https://dcmii.de/faq)**
+> **[Website](https://dcmii.de)** · **[Download & install](https://dcmii.de/download)** · **[Discord](https://discord.com/invite/ywu89ZJweG)** · **[Changelog](https://dcmii.de/changelog)** · **[FAQ](https://dcmii.de/faq)**
 
-The DCMii F-16 Sufa Mod brings ten F-16 variants to DCS World, including the F-16I Sufa, the F-16D Barak and the USAF F-16D Block 40/42/50/52, with a two-seat pilot/WSO multicrew system, visible crew figures, native DTC support, the native AN/AAQ-33 Sniper ATP, a reworked CFT fuel system, a full standalone weapon lineup and Helios support. It is based on the **IDF Mods Project** F-16 mod, which the DCMii team has overhauled, substantially extended and fixed.
+DCMii brings **twelve F-16** to DCS World: the F-16CM Block 50, the F-16D Block 40, 42, 50, 52, 70 and 72, the Israeli Barak 30 and Barak 40 and the F-16I Sufa. Eleven of them have two seats that work, with pilot and WSO each on their own PC. It is based on the F-16 mod of the **IDF Mods Project**, which the DCMii team has overhauled, extended and fixed.
 
-> **Requirement:** DCS World **2.9.33** with the official **DCS: F-16C Viper** module.
+> **You need:** DCS World **2.9.34.31370**, the official **DCS: F-16C Viper** module and Windows 10 or 11.
 
-## What's new in V5.2.0
+## What is new in V6.0.0
 
-- **Choose your own F-16** — the new DCMii Installer has an **Aircraft options** card with one tile per aircraft, applied with every install or update or right away with **Apply options**. Other players see your aircraft with their own choice.
-- **F-16C Center Pedestal Display on / off** — off gives ED's standard center pedestal (ADI, HSI, standby instruments) instead of a dark CPD; the AN/ALQ-213 panel stays.
-- **WarHUD on five more airframes** — besides the Block 40 / 42 now also the **F-16C Block 50**, **F-16D Block 50 / 52** (incl. NS) and **Barak 40**, each with the AN/AAQ-13 FLIR / TFR pod; chosen per aircraft in the Installer.
-- **Rafael Derby and I-Derby ER** — new BVR missiles with their own models and live DLZ, wherever an AIM-120C may hang; OSB 6 cycles C-5 → C-8 → D-3 → DERBY → DERBY-ER.
-- **Multicrew & fixes** — horizontal-stabilizer sync for smooth `R` handovers, CMS / CMDS / jettison on all two-seaters with ALQ-213 or ASPIS II, ALQ-213 DTC programs (MAN 1–6) on the two-seaters, crash fix for a second flight in a different two-seater, SMS sync and data link with DCS outside Program Files.
-- **Cockpit & exterior** — Sufa-style side consoles in the F-16I front cockpit, symmetric GE nozzle petals.
-- **Delivery** — about 1 GB, **only through the new DCMii_Installer.exe** (the previous Installer stays on V5.1.0).
+Over 100 fixes and improvements since 5.2.4, more than 50 of them for multicrew, worked out in 60 test builds.
 
-Full details: [V5.2.0 Changelog](V5.2.0_Changelog.pdf) · [dcmii.de/changelog](https://dcmii.de/changelog)
+- **F-16D Block 70 and Block 72.** Two new aircraft with a cockpit of their own: big centre display in both seats, wide head-up display and a colour threat display.
+- **Multicrew rebuilt.** Locks, IFF, DED, steerpoints, targeting pod, weapons, fuel and switches now end up the same in both seats. New: choose between **Combat** (each seat has its own display pages) and **Trainer** (both see the same).
+- **New weapons.** IRIS-T, SPICE-1000, ROCKS and APKWS. The Python-5 was rebuilt, the Derbys were repainted. SPICE-1000 and SPICE-2000 can show a live picture from their nose.
+- **Drag chute** for every two-seater except the F-16I, and as an option for the F-16C.
+- **More flares and chaff.** 120 each for all jets with a spine, more with the new PIDS+ pylon.
+- **Fresh cockpits.** New surfaces in the two-seaters, instruments that glow at night and a dark Israeli cockpit for Barak and Sufa.
+- **Crew with character.** New figures, separate helmets for front and back, and heads that turn the way you look.
+- **Installer 2.0.** A new look, an overview for updates, options and packages, and a much smaller livery package.
 
-### V5.1.0 highlights
-
-- **DCS 2.9.33 & F16V-PoBit V3.1** — full compatibility with the current DCS build and the integrated F16V-PoBit V3.1 core (FCR ECM status readout, improved SDB PRE target handling, SPI and TGP stability fixes, display brightness persistence, Scorpion HMD DLZ refinements).
-- **New weapons** — **AGM-88J SiAW** (stations 3, 4, 6, 7), **AGM-158 JASSM** and **GBU-54 LJDAM** (single and BRU-57) across all ten variants.
-- **Performance** — 3.25 GB less VRAM through BC7 texture recompression, HUD-repeater auto-pause in singleplayer while sitting in the front seat, and a lock-free shared-memory link between the multicrew scripts (no more per-frame disk writes).
-- **Deeper multicrew sync** — live fuel (incl. air-to-air refueling, all 48 tank combinations), DED pages and inputs, Data Cartridge waypoints and SMS / inventory counts are synchronized between both seats; smoother canopy, throttle and rotary-switch sync; rear-seat RWR power restored.
-- **Exterior & cockpit** — new 4K F110-GE-129 engine texture, livery custom args to hide the drag-chute ECM pods, flush TGP pylon on the GE two-seaters, restored JHMCS visor housing, Helios double-image fix (by ÇAKIR), AN/ALR-93 threat audio.
-
-V5.1.0 details: [dcmii.de/changelog/v5-1-0](https://dcmii.de/changelog/v5-1-0)
-
-Earlier releases: [all releases on dcmii.de](https://dcmii.de/changelog)
+Everything in detail: [V6.0.0 Changelog](V6.0.0_Changelog.pdf) · [dcmii.de/changelog](https://dcmii.de/changelog)
 
 ## Aircraft
 
-| Variant | Seats | Notes |
-| --- | --- | --- |
-| F-16CM Block 50 | 1 | Center Pedestal Display (CPD) or ED standard pedestal (Installer option), AN/ALQ-213 EWMS, sharper HUD/HMD; optional WarHUD |
-| F-16D Block 40 | 2 | USAF, GE engine (Big Mouth), no CFT, ALR-56M RWR; optional WarHUD and AN/AAQ-13 |
-| F-16D Block 42 | 2 | USAF, P&W engine (Small Mouth), no CFT, ALR-56M RWR; optional WarHUD and AN/AAQ-13 |
-| F-16D Block 50 | 2 | Dorsal spine, GE engine (Big Mouth), ALR-56M RWR, AN/ALQ-213 EWMS; optional AN/ALR-93 and WarHUD |
-| F-16D Block 50 NS | 2 | No spine, GE engine (Big Mouth), ALR-56M RWR, no rear HUD repeater; optional AN/ALR-93 and WarHUD |
-| F-16D Block 52 | 2 | Dorsal spine, P&W engine (Small Mouth), ALR-56M RWR, AN/ALQ-213 EWMS; optional AN/ALR-93 and WarHUD |
-| F-16D Block 52 NS | 2 | No spine, P&W engine (Small Mouth), ALR-56M RWR, no rear HUD repeater; optional AN/ALR-93 and WarHUD |
-| F-16D Barak 30 | 2 | Israeli two-seater, GE engine (Big Mouth), IDF RWR; no rear HUD-repeater camera |
-| F-16D Barak 40 | 2 | Israeli two-seater, GE engine (Big Mouth), IDF RWR; no CFT; optional WarHUD |
-| F-16I Sufa | 2 | Sufa cockpit with Sufa-style side consoles, P&W engine (Small Mouth), Sufa-style RWR, CFT options; optional AN/AAQ-13 |
+| Aircraft | Seats | Engine, intake | Spine | Threat display | WarHUD | View for the WSO |
+| --- | --- | --- | --- | --- | --- | --- |
+| F-16CM Block 50 | 1 | GE, Big Mouth | no | ALR-56M, ATD or ALR-93 | option | |
+| F-16D Block 40 | 2 | GE, Big Mouth | no | ALR-56M | option | HUD monitor |
+| F-16D Block 42 | 2 | P&W, Small Mouth | no | ALR-56M | option | HUD monitor |
+| F-16D Block 50 | 2 | GE, Big Mouth | yes | ALR-56M or ALR-93 | option | HUD monitor |
+| F-16D Block 50 NS | 2 | GE, Big Mouth | no | ALR-56M or ALR-93 | option | display page |
+| F-16D Block 52 | 2 | P&W, Small Mouth | yes | ALR-56M or ALR-93 | option | HUD monitor |
+| F-16D Block 52 NS | 2 | P&W, Small Mouth | no | ALR-56M or ALR-93 | option | display page |
+| **F-16D Block 70** (new) | 2 | GE, Big Mouth | yes | ATD | option | HUD monitor |
+| **F-16D Block 72** (new) | 2 | P&W, Small Mouth | yes | ATD | option | HUD monitor |
+| F-16D Barak 30 | 2 | GE, Big Mouth | yes | Israeli RWR | no | none |
+| F-16D Barak 40 | 2 | GE, Big Mouth | yes | Israeli RWR | option | HUD monitor |
+| F-16I Sufa | 2 | P&W, Small Mouth | yes | Sufa RWR | no | HUD monitor |
+
+“Option” means: you choose it for each aircraft in the installer.
 
 ## Key features
 
-- **Multicrew:** pilot and WSO in one aircraft, synchronized cold start, Request Control (`R` in multiplayer), shared mission systems, jettison and horizontal-stabilizer sync and a rear-cockpit HUD-repeater camera on supported variants.
-- **Native DTC:** DCS Data Transfer Cartridge support on all variants.
-- **Native AN/AAQ-33 Sniper ATP:** selectable separately from the Litening pod.
-- **Avionics and cockpit:** Sufa-style RWR, round ALR-56M RWR on USAF two-seaters, AN/ALQ-213 EWMS, optional AN/ALR-93 (ASPIS II), HSD moving map, sharper HUD/HMD lines, CPD (or ED standard pedestal) in the F-16CM, and optional WarHUD + AN/AAQ-13 FLIR / TFR chosen per aircraft in the Installer.
-- **Standalone weapons and fuel:** built-in GBU-39/53 SDB, GBU-54 LJDAM, GBU-62 LJDAM-ER, AGM-88E HARM, AGM-88J SiAW, AGM-158 JASSM, AGM-154 A/B/C JSOW, SPICE-2000, Python-5, AIM-120 B/C-5/C-8/D-3, Rafael Derby / I-Derby ER and AIM-7M Sparrow with no global DCS overrides, plus realistic two-seat and CFT fuel handling.
-- **Helios:** DED and RWR exports from all four cockpits without double images.
+- **Multicrew:** pilot and WSO in one aircraft, each on their own PC. Shared switches, DED, steerpoints, radar locks, IFF, targeting pod, weapons, fuel and countermeasures. Take over the controls with `R`.
+- **Your own F-16:** centre display, threat display, WarHUD, drag chute, PIDS+ and APKWS are chosen in the installer and can be changed at any time without a new download.
+- **Weapons:** IRIS-T, Python-5, Derby, I-Derby ER, AIM-120D-3, AIM-7M, SPICE-1000, SPICE-2000, ROCKS, AGM-88E, AGM-88J, AGM-154, AGM-158, GBU-39, GBU-53, GBU-54, GBU-62 and APKWS. They are weapons of their own and do not replace any DCS weapon of other aircraft.
+- **Data cartridge** and the native AN/AAQ-33 Sniper pod in all variants.
+- **30 paint schemes** from eleven air forces in the optional livery package.
+- **Helios:** DED and radar warning exports from all cockpits.
 
-### Controls
+### Keys DCMii adds
 
 | Key | Function |
 | --- | --- |
-| `9` / `0` | Singleplayer: select the pilot (`9`) or WSO (`0`) seat |
-| `R` | Multiplayer: request flight control without changing seats |
-| `RShift+P` | Show or hide the pilot and WSO figures |
-| `V` | Toggle the helmet visor |
-
-A full overview is on [dcmii.de/features](https://dcmii.de/features).
-
-## Download
-
-| Option | What it is |
-| --- | --- |
-| **DCMii Installer** (`DCMii_Installer.exe`) | **The only way to install DCMii.** Downloads and installs DCMii in one step and keeps it up to date. Get it on the [DCMii Discord](https://discord.gg/3cS3ACjEs) or in the [Google Drive folder](https://drive.google.com/drive/folders/1TOPeYokL09qGGidg5-iWRLYPqAdklzlh?usp=sharing). |
-| **[Google Drive](https://drive.google.com/drive/folders/1TOPeYokL09qGGidg5-iWRLYPqAdklzlh?usp=sharing)** | The installer, documentation, README and LICENSE. |
-| **[dcmii.de/download](https://dcmii.de/download)** | Step-by-step installation guide. |
-| **[Releases](https://github.com/DCMii-viper/DCMii/releases)** | Release history. |
-
-**Verify your download:** only download DCMii from the links above. To check that your copy is genuine and unmodified, run `Get-FileHash .\DCMii_Installer.exe -Algorithm SHA256` in PowerShell and compare it against the hash published on the [DCMii Discord](https://discord.gg/3cS3ACjEs).
+| `9` / `0` | Front seat / back seat, when you fly alone |
+| `R` | Take over the controls in multicrew |
+| `V` | Helmet visor |
+| `RShift` `P` | Show or hide the crew figures |
+| `LCtrl` `LAlt` `LShift` `P` / `O` / `I` | Drag chute: deploy / release / pack a new one |
 
 ## Installation
 
-Close DCS before installing or updating. Coming from V4.3.x or earlier: disable and remove all previous DCMii packages in OvGME first (including the retired separate weapon packages).
+1. Close DCS. Download [`DCMii_Installer_2.0.msi`](DCMii_Installer_2.0.msi) from this page, [dcmii.de/download](https://dcmii.de/download) or our [Discord](https://discord.com/invite/ywu89ZJweG) and open it.
+2. **Folders:** the installer finds DCS and your Saved Games profile by itself. Keep **Normal install**, or choose OvGME if you manage your mods with it.
+3. **Packages:** the core is always included. WarHUD + AN/AAQ-13, AN/ALR-93 (ASPIS II) and the liveries are optional.
+4. **Aircraft options:** choose the equipment of each jet, and Combat or Trainer.
+5. **Install:** click **Install selected**. The download is about 9 GB. Plan about 27 GB of free space while it installs.
 
-DCMii is installed and updated **only with the DCMii Installer** — there are no archives for a manual installation. If you manage your mods in OvGME, choose **OvGME install** in the Installer.
+**You already fly 5.x?** Open your installer, click **Update installer**, then **Update to 6.0.0**. This version is one complete download, so it takes longer than usual. Your folders, packages and options stay.
 
-### Installation with the DCMii Installer
+> **Do not install Pobit’s F16V mod on top of DCMii.** Everything DCMii needs from it is already inside, and its own installer would overwrite our files.
 
-1. Run the **new** `DCMii_Installer.exe` with DCS closed. It needs no installation of its own.
-2. Choose **Normal install** (the installer manages DCMii itself, no OvGME needed) or **OvGME install** (the DCS packages go into your OvGME mods folder and you enable them in OvGME).
-3. Check the folders: the DCS World folder (or the OvGME mods folder) and your Saved Games profile are found automatically; otherwise use **Browse…**.
-4. Tick the packages you want. The DCMii core (`DCMii-F-16-Project`, `DCMii-PW-229 Sounds-Project` and crew scripts) is required; `DCMii-WARHUD-Project`, `DCMii-ALR93-Project` and the liveries are optional.
-5. Click **Install selected**. The installer displays the required download and disk space before starting, and installs the V5.0.0 base plus all updates up to V5.2.0.
-6. Check the **Aircraft options** card: CPD or standard pedestal for the F-16C, and which aircraft get the WarHUD + AN/AAQ-13 (the tiles appear while `DCMii-WARHUD-Project` is selected). Change it any time with DCS closed via **Apply options**.
+**Check your download.** Only use the links above. To make sure that your copy is genuine, compare the checksum in PowerShell:
 
-Already on V5.0.x or V5.1.0? Download the **new** `DCMii_Installer.exe` (the previous Installer stays on V5.1.0 and shows "No update available"), click **Update** — it downloads only the V5.2.0 update (about 1 GB) — and then check the Aircraft options. Unchanged packages are not rewritten. **Disable** and **Uninstall** restore your original files.
+```powershell
+Get-FileHash .\DCMii_Installer_2.0.msi -Algorithm SHA256
+```
 
-> **Pobit F16V mod:** DCMii contains the F16V files it needs (F16V-PoBit V3.1 core). Do not install Pobit's F16V mod on top — its installer writes into the DCS folder and overwrites DCMii files.
+`8433FB5D7DF86A400A23796E4200D28A6AC2C97D2714B714BB9716345504C5DA`
 
-Step-by-step guide: [dcmii.de/download](https://dcmii.de/download#install)
+## Guides
 
-**Documentation (V5.2.0):**
+| Guide | For what |
+| --- | --- |
+| [Install Guide](V6.0.0_Install_Guide.pdf) | First installation, updates, OvGME, troubleshooting |
+| [Beginner’s Guide](V6.0.0_Beginners_Guide.pdf) | Your first flight, step by step |
+| [Multicrew Guide](V6.0.0_Multicrew_Guide.pdf) | Flying with two people |
+| [Feature Reference](V6.0.0_Feature_Reference.pdf) | Every aircraft, display, weapon and button |
+| [Changelog](V6.0.0_Changelog.pdf) | Everything that changed since 5.2.4 |
+| [Kneeboard Card](V6.0.0_Kneeboard_Card.pdf) | The most important things on one sheet |
 
-- [Installation Instructions](V5.2.0_Installation_Instructions.pdf) — DCMii Installer, updating, aircraft options and troubleshooting
-- [Beginner's Guide](V5.2.0_Beginners_Guide.pdf)
-- [Feature Reference](V5.2.0_Feature_Reference.pdf)
-- [Changelog V5.2.0](V5.2.0_Changelog.pdf) · [earlier releases on dcmii.de](https://dcmii.de/changelog)
+You can also read them online at [dcmii.de](https://dcmii.de).
 
 ## Multiplayer
 
-Both crew members need the same DCMii version (V5.2.0 via the DCMii Installer), including the matching Saved Games scripts (`Scripts/DCMII_MC_V3` and `Scripts/Hooks/DCMII_MC_Role.lua`), and a server that supports the mod; for the shared aircraft both should pick the same WarHUD option. Some servers reject modified DCS-root files through integrity checks.
+- Pilot and WSO both need **V6.0.0** and the same multicrew mode, Combat or Trainer. If something does not match, the cockpit tells you.
+- Both open the rearm window and choose the same loadout. Fuel is shared.
+- The server needs the matching **DCMii Server Edition**. Server owners can ask for it on our [Discord](https://discord.com/invite/ywu89ZJweG).
+- The new aircraft are called `F-16D_70` and `F-16D_72`. Mission makers add both to the aircraft list of each airbase warehouse.
 
-**Confirmed server:** Pixel Storm.
+## Limits worth knowing
 
-In multicrew, pilot and WSO must each request and complete rearm and refuel on their own client.
-
-The leg kneeboard uses the DCS ownship export. On servers that do not allow it, the sheet may stay dark until the kneeboard is opened; the crew figures work normally.
-
-## Known issues
-
-- F-16C with the CPD switched off: the CPD shape can still be seen through the canopy from outside.
-- No CPD for the Block 50 / 52 two-seaters in this release.
-
-## Known limits
-
-Intentionally not synchronized between the seats: TGP/FCR cursor and target lock, the underlying native INS alignment, threat display and CMDS/ECM states, and IFF codes.
-
-The night-vision and FLIR shader changes apply to all aircraft in DCS while the core package is enabled. All DCMii weapons are standalone and do not replace stock DCS weapons for other aircraft.
+- DCMii 6.0.0 is made for DCS version 2.9.34.31370. After a DCS update, wait for our word on Discord before you update.
+- Servers with a strict integrity check do not accept modified aircraft.
+- In multicrew, both players request rearming themselves.
+- Aircraft options are personal. Others see your jet with their own choice.
 
 ## Community and support
 
+- **Discord:** [discord.com/invite/ywu89ZJweG](https://discord.com/invite/ywu89ZJweG), for downloads, news and help
 - **Website:** [dcmii.de](https://dcmii.de)
-- **Discord:** [discord.gg/3cS3ACjEs](https://discord.gg/3cS3ACjEs) — downloads, support tickets, release announcements
 - **YouTube:** [@viper-spike](https://www.youtube.com/@viper-spike)
 
-For support, open a ticket on Discord and include your DCS version, aircraft variant, a description of the problem and your `dcs.log` if possible. The DCMii Installer writes its own log (**Open log** in the installer).
+If something does not work, open a ticket on Discord. Tell us your DCS version, the aircraft and what happened, and add `Saved Games\DCS\Logs\dcs.log` from right after the flight. For multicrew problems we need the log of **both** PCs. The installer has its own log.
 
 ## Credits
 
-- **IDF Mods Project** — original F-16I Sufa / F-16D mod base and aircraft variants
-- **Kaiqi / Pobit** — F16V-PoBit Core V3.1 (CPD, GBU-39/53, GBU-54, GBU-62, AGM-88E/J, AGM-158, WarHUD, AN/AAQ-13, AN/ALQ-213, AN/ALR-93)
-- **Roughmaster** — Hellenic Air Force liveries
-- **Crash** — Bulgarian Air Force liveries
-- **DCMii Modding Team** (viper.spike) — overhaul, multicrew system, standalone weapons, CFT fuel system, exterior and cockpit rework, Installer and packaging
-- **itsTomK1** — contributions
-- **ÇAKIR** — Helios double-image fix
-- **Pixel Storm team** — support for multiplayer development
-- Everyone who submitted bug reports and feedback
+- **IDF Mods Project**: original F-16I Sufa and F-16D mod, base models and aircraft variants
+- **Kaiqi-Pobit Project**
+- **Roughmaster**: Hellenic Air Force liveries
+- **Crash**: Bulgarian Air Force liveries
+- **itsTomK1**: contributions
+- **ÇAKIR**: Helios double-image fix
+- **Pixel Storm team**: support for multiplayer development
+- **DCMii Modding Team** (viper.spike): overhaul, multicrew, weapons, cockpits and exterior, installer and packaging
+- Everyone who flew the test versions, sent a log or reported a bug
 
-This list is not exhaustive. Other original contributors keep the credit for their respective models, textures, scripts, liveries, code and tools. Existing credits, copyright notices and license information supplied with the original projects and assets must be retained. Credit for one person's work must never be assigned to someone else.
+This list is not exhaustive. Other original contributors keep the credit for their respective models, textures, scripts, liveries, code and tools. Existing credits, copyright notices and license information supplied with the original projects and assets must be retained. Credit for one person’s work must never be assigned to someone else.
 
 ## Usage and license
 
-Please read [LICENSE.md](LICENSE.md) before using or modifying project files. In short:
+Please read [LICENSE.md](LICENSE.md) before you use or modify project files. In short:
 
 - Personal use and private modifications are permitted where the relevant rights holders allow them.
 - Do not reupload, redistribute or publish this mod or modified versions without the necessary written permissions.
-- Do not present this project or someone else's contributions as your own.
+- Do not present this project or someone else’s contributions as your own.
 - Keep all existing copyright notices and creator credits intact.
 
 Permission from one contributor does not grant rights over materials owned by other contributors.

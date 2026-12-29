@@ -4,6 +4,8 @@ Copyright © 2026 Hannes Frimmel (DCMii Modding Team) – Original contributions
 
 All rights reserved, subject to the rights of the respective original creators.
 
+This license applies to DCMii V6.0.0 and to later versions, until a newer version of this file replaces it. It covers the mod and everything the DCMii team made for it: the DCMii Installer, the DCMii Server Edition, DCMii Connect, the guides, the logo and the pictures.
+
 ## 1. Permitted Use
 
 Users are permitted to:
@@ -12,6 +14,8 @@ Users are permitted to:
 - Use the mod within DCS World.
 - Modify the mod for their own private use.
 - Create personal customizations, provided they are not publicly distributed.
+- Make and publish screenshots, videos and streams that show the mod.
+- Run the DCMii Server Edition on their own DCS server, once they have received it from the DCMii team.
 
 These permissions apply only to materials for which the respective copyright holders have authorized such use.
 
@@ -24,6 +28,8 @@ Without prior written permission from all relevant rights holders, users are NOT
 - Release modified versions as their own mod or project.
 - Share or sell files belonging to this mod, including modified copies.
 - Incorporate protected materials from this mod into another publicly distributed project without authorization.
+- Offer the mod, the installer or the Server Edition for download anywhere else. Please link to [dcmii.de](https://dcmii.de) instead.
+- Remove, change or bypass the version check and the protection of the mod files.
 
 ## 3. Creator Credits & Attribution
 
@@ -32,10 +38,11 @@ Without prior written permission from all relevant rights holders, users are NOT
 This includes, but is not limited to:
 
 - **IDF Mods Project** – Original mod base.
-- **Kaiqi / Pobit** – F16V-PoBit Core V3.1 contributions (CPD, GBU-39/53, GBU-54, GBU-62, AGM-88E/J, AGM-158, WarHUD, AN/AAQ-13, AN/ALQ-213, AN/ALR-93).
+- **Kaiqi-Pobit Project**
 - **ÇAKIR** – Helios double-image fix (DED and RWR exports).
 - **Roughmaster** – Livery contributions.
 - **Crash** – Livery contributions.
+- **itsTomK1** – Contributions.
 - **All other original creators and contributors** – Their respective code, textures, models, scripts, liveries, assets, and other contributions.
 
 The following rules apply:
@@ -80,6 +87,11 @@ All third-party materials remain the intellectual property of their respective o
 
 This license does not replace, override, or modify existing licenses or permissions granted by third-party copyright holders.
 
+The DCMii Installer uses open-source software that keeps its own license:
+
+- **[ZstdSharp](https://github.com/oleg-st/ZstdSharp)** – Copyright Oleg Stepanischev, MIT License.
+- **[.NET](https://github.com/dotnet/runtime)** – Copyright .NET Foundation and Contributors, MIT License.
+
 ## 7. GitHub
 
 Nothing in this license restricts rights required by GitHub's Terms of Service for viewing and forking public repositories.
@@ -88,6 +100,6 @@ No additional redistribution rights are granted beyond those expressly authorize
 
 ## 8. Disclaimer
 
-This is an unofficial DCS World modification and is not affiliated with or endorsed by Eagle Dynamics.
+This is an unofficial DCS World modification and is not affiliated with or endorsed by Eagle Dynamics. DCS World and the DCS: F-16C Viper belong to their respective owners.
 
 The mod is provided "AS IS", without warranty of any kind, to the extent permitted by applicable law.
