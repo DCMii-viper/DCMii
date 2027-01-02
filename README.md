@@ -1,6 +1,6 @@
 # DCMii F-16 Sufa Mod for DCS World
 
-**Current version: V6.0.0 “Revolution”** · Unofficial community project for DCS World · Made by the DCMii Modding Team (Digital Combat Mod Integration Intelligence)
+**Current version: V6.0.1** · Unofficial community project for DCS World · Made by the DCMii Modding Team (Digital Combat Mod Integration Intelligence)
 
 > ### Download, guides and support: **[dcmii.de](https://dcmii.de)**
 > DCMii is installed with the **DCMii Installer 2.0**. Get it from **[dcmii.de/download](https://dcmii.de/download)**, our **[Discord](https://discord.com/invite/ywu89ZJweG)** or right here: **[DCMii_Installer_2.0.msi](DCMii_Installer_2.0.msi)**. This repository contains the installer, the guides, README and LICENSE. The mod itself is too large for GitHub, the installer downloads it for you.
@@ -11,7 +11,19 @@ DCMii brings **twelve F-16** to DCS World: the F-16CM Block 50, the F-16D Block 
 
 > **You need:** DCS World **2.9.34.31370**, the official **DCS: F-16C Viper** module and Windows 10 or 11.
 
-## What is new in V6.0.0
+## What is new in V6.0.1
+
+An update on top of 6.0.0, built from the reports of the first days.
+
+- **Nine liveries painted from scratch** after photos of the real jets: Poland, Morocco (2), Belgium, Romania, Bahrain (2), Taiwan and Indonesia. Squadron patches on the crew.
+- **Cockpit:** free click spots for gear handle, DN LOCK REL and ALQ-213, all six positions on FUEL QTY SEL, clean labels on the HSD map and a PICT chart with the right brightness and contrast at once, chaff and flare counters right above their switches, a camera picture on the rear HUD page of the jets without spine, 13 more flags for the glareshield.
+- **Fuel and stores:** balanced forward and aft tanks in the two-seaters, the 600 gallon tank in the SMS, steady fuel reading after a tank jettison.
+- **Multicrew:** HARM page, jettison, canopy, visors and heads match in both seats, and the crew link comes back after a freeze.
+- **Smoother:** lighter cockpit models and less work in the distance.
+
+Everything in detail: [V6.0.1 Changelog](V6.0.1_Changelog.pdf)
+
+## What came with V6.0.0
 
 Over 100 fixes and improvements since 5.2.4, more than 50 of them for multicrew, worked out in 60 test builds.
 
@@ -72,7 +84,9 @@ Everything in detail: [V6.0.0 Changelog](V6.0.0_Changelog.pdf) · [dcmii.de/chan
 4. **Aircraft options:** choose the equipment of each jet, and Combat or Trainer.
 5. **Install:** click **Install selected**. The download is about 9 GB. Plan about 27 GB of free space while it installs.
 
-**You already fly 5.x?** Open your installer, click **Update installer**, then **Update to 6.0.0**. This version is one complete download, so it takes longer than usual. Your folders, packages and options stay.
+**You already have 6.0.0?** Open DCMii Installer 2.0 and click **Update to 6.0.1**. It only loads the update (3.8 GB), your options and packages stay.
+
+**You already fly 5.x?** Open your installer, click **Update installer**, then **Update to 6.0.1**. This version is one complete download, so it takes longer than usual. Your folders, packages and options stay.
 
 > **Do not install Pobit’s F16V mod on top of DCMii.** Everything DCMii needs from it is already inside, and its own installer would overwrite our files.
 
@@ -92,21 +106,22 @@ Get-FileHash .\DCMii_Installer_2.0.msi -Algorithm SHA256
 | [Beginner’s Guide](V6.0.0_Beginners_Guide.pdf) | Your first flight, step by step |
 | [Multicrew Guide](V6.0.0_Multicrew_Guide.pdf) | Flying with two people |
 | [Feature Reference](V6.0.0_Feature_Reference.pdf) | Every aircraft, display, weapon and button |
-| [Changelog](V6.0.0_Changelog.pdf) | Everything that changed since 5.2.4 |
+| [Changelog 6.0.1](V6.0.1_Changelog.pdf) | Everything that changed since 6.0.0 |
+| [Changelog 6.0.0](V6.0.0_Changelog.pdf) | Everything that changed between 5.2.4 and 6.0.0 |
 | [Kneeboard Card](V6.0.0_Kneeboard_Card.pdf) | The most important things on one sheet |
 
 You can also read them online at [dcmii.de](https://dcmii.de).
 
 ## Multiplayer
 
-- Pilot and WSO both need **V6.0.0** and the same multicrew mode, Combat or Trainer. If something does not match, the cockpit tells you.
+- Pilot and WSO both need **V6.0.1** and the same multicrew mode, Combat or Trainer. If something does not match, the cockpit tells you.
 - Both open the rearm window and choose the same loadout. Fuel is shared.
 - The server needs the matching **DCMii Server Edition**. Server owners can ask for it on our [Discord](https://discord.com/invite/ywu89ZJweG).
 - The new aircraft are called `F-16D_70` and `F-16D_72`. Mission makers add both to the aircraft list of each airbase warehouse.
 
 ## Limits worth knowing
 
-- DCMii 6.0.0 is made for DCS version 2.9.34.31370. After a DCS update, wait for our word on Discord before you update.
+- DCMii 6.0.1 is made for DCS version 2.9.34.31370. After a DCS update, wait for our word on Discord before you update.
 - Servers with a strict integrity check do not accept modified aircraft.
 - In multicrew, both players request rearming themselves.
 - Aircraft options are personal. Others see your jet with their own choice.
